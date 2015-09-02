@@ -6,6 +6,7 @@ Welcome to the BlockBox wiki!
 # 安装过程
 # 接口方法
 ## 底层方法
+[即使](www.shenhuait.com)
 ## 通用方法
 ## 扩展方法
 
