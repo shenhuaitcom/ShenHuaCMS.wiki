@@ -10,12 +10,7 @@ Welcome to the BlockBox wiki!
 2. ![神华科技](http://www.shenhuait.com/images/logo.png)
 3. **版权所有，翻版必究**
 4. _开发人员：徐清凯_
-5. 
-`<%
-SH.Tool news = new SH.Tool();
-news.List();
-%>
-`
+
 ## 通用方法
 * 静态方法
 * 动态方法
