@@ -6,7 +6,15 @@ Welcome to the BlockBox wiki!
 # 安装过程
 # 接口方法
 ## 底层方法
-[即使](www.shenhuait.com)
+[官网](http://www.shenhuait.com)
+![神华科技](http://www.shenhuait.com/images/logo.png)
+**版权所有，翻版必究**
+_开发人员：徐清凯_
+`<%
+SH.Tool news = new SH.Tool();
+news.List();
+%>
+`
 ## 通用方法
 ## 扩展方法
 
