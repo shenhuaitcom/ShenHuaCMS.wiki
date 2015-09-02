@@ -7,6 +7,8 @@ Welcome to the BlockBox wiki!
 # 接口方法
 ## 底层方法
 [官网](http://www.shenhuait.com)
+***
+
 ![神华科技](http://www.shenhuait.com/images/logo.png)
 **版权所有，翻版必究**
 _开发人员：徐清凯_
@@ -19,3 +21,5 @@ news.List();
 ## 扩展方法
 
 # 版权声明
+
+***
